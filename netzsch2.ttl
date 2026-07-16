@@ -1,0 +1,174 @@
+@prefix : <http://example.org/ontology/unknown#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix csvw: <http://www.w3.org/ns/csvw#> .
+@prefix emmo: <https://w3id.org/emmo#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix chameo: <https://w3id.org/emmo/domain/characterisation-methodology/chameo#> .
+@prefix battinfo: <http://w3id.org/battinfo#> .
+
+
+@prefix equipment: <https://w3id.org/batteryequipment/public/ontology#> .
+@prefix coater: <https://w3id.org/coater/public/ontology#> .
+@prefix mixer: <https://w3id.org/mixer/public/ontology#> .
+
+@base <https://w3id.org/netzsch/public/ontology> .
+@prefix netzsch: <https://w3id.org/netzsch/public/ontology#> .
+
+
+<https://w3id.org/netzsch/public/ontology#> rdf:type owl:Ontology ;
+                                             owl:imports <https://w3id.org/emmo/1.0.0-rc1> ,
+                                                         <https://w3id.org/emmo/1.0.0-beta7/disciplines/manufacturing> ,
+                                                         <https://w3id.org/emmo/domain/characterisation-methodology/1.0.0/chameo-inferred> ;
+    owl:imports <https://raw.githubusercontent.com/HEU-BATMACHINE/equipment-public-resources/refs/heads/main/equipment.ttl> ;
+                                             rdfs:comment "An extension of the EMMO ontology defining the equipment and processes for the mixer equipment." ,
+                                                          "An extension of the EMMO ontology defining the generic concepts for the description of battery production equipment." ;
+                                             rdfs:label "Custom ontology for describing battery production equipment." ,
+                                                        "Custom ontology for describing mixer for batteries." .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+
+###  https://w3id.org/netzsch/public/ontology#hasMillElectricCurrentData
+netzsch:hasMillElectricCurrentData rdf:type owl:ObjectProperty ;
+                                 rdfs:subPropertyOf emmo:EMMO_fd689787_31b0_41cf_bf03_0d69af76469d ;
+                                 rdfs:domain chameo:RawData ;
+                                 rdfs:range emmo:EMMO_c995ae70_3b84_4ebb_bcfc_69e6a281bb88 ;
+                                 rdfs:comment "Electric Current in the pump device Data measurement." ;
+                                 rdfs:label "hasMillElectricCurrentData" ;
+                                 skos:prefLabel "hasMillElectricCurrentData"@en .
+
+
+###  https://w3id.org/netzsch/public/ontology#hasMillInletPressureData
+netzsch:hasMillInletPressureData rdf:type owl:ObjectProperty ;
+                               rdfs:subPropertyOf emmo:EMMO_fd689787_31b0_41cf_bf03_0d69af76469d ;
+                               rdfs:domain chameo:RawData ;
+                               rdfs:range emmo:EMMO_50a44256_9dc5_434b_bad4_74a4d9a29989 ;
+                               rdfs:comment "Inlet Pressure in the milling device Data measurement." ;
+                               rdfs:label "hasMillInletPressureData" ;
+                               skos:prefLabel "hasMillInletPressureData"@en .
+
+
+###  https://w3id.org/netzsch/public/ontology#hasMillInletTemperatureData
+netzsch:hasMillInletTemperatureData rdf:type owl:ObjectProperty ;
+                                  rdfs:subPropertyOf emmo:EMMO_fd689787_31b0_41cf_bf03_0d69af76469d ;
+                                  rdfs:domain chameo:RawData ;
+                                  rdfs:range emmo:EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f ;
+                                  rdfs:comment "Inlet Temperature in the milling device Data measurement." ;
+                                  rdfs:label "hasMillInletTemperatureData" ;
+                                  skos:prefLabel "hasMillInletTemperatureData"@en .
+
+
+###  https://w3id.org/netzsch/public/ontology#hasMillOutletTemperatureData
+netzsch:hasMillOutletTemperatureData rdf:type owl:ObjectProperty ;
+                                   rdfs:subPropertyOf emmo:EMMO_fd689787_31b0_41cf_bf03_0d69af76469d ;
+                                   rdfs:domain chameo:RawData ;
+                                   rdfs:range emmo:EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f ;
+                                   rdfs:comment "Outlet Temperature in the milling device Data measurement." ;
+                                   rdfs:label "hasMillOutletTemperatureData" ;
+                                   skos:prefLabel "hasMillOutletTemperatureData"@en .
+
+
+###  https://w3id.org/netzsch/public/ontology#hasMillPowerData
+netzsch:hasMillPowerData rdf:type owl:ObjectProperty ;
+                       rdfs:subPropertyOf emmo:EMMO_fd689787_31b0_41cf_bf03_0d69af76469d ;
+                       rdfs:domain chameo:RawData ;
+                       rdfs:range emmo:EMMO_09b9021b_f97b_43eb_b83d_0a764b472bc2 ;
+                       rdfs:comment "Power in the pump device Data measurement." ;
+                       rdfs:label "hasMillPowerData" ;
+                       skos:prefLabel "hasMillPowerData"@en .
+
+
+###  https://w3id.org/netzsch/public/ontology#hasMillSealTemperatureData
+netzsch:hasMillSealTemperatureData rdf:type owl:ObjectProperty ;
+                                 rdfs:subPropertyOf emmo:EMMO_fd689787_31b0_41cf_bf03_0d69af76469d ;
+                                 rdfs:domain chameo:RawData ;
+                                 rdfs:range emmo:EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f ;
+                                 rdfs:comment "Sealing Fluid Temperature in the milling device Data measurement." ;
+                                 rdfs:label "hasMillSealTemperatureData" ;
+                                 skos:prefLabel "hasMillSealTemperatureData"@en .
+
+
+###  https://w3id.org/netzsch/public/ontology#hasMillSpeedData
+netzsch:hasMillSpeedData rdf:type owl:ObjectProperty ;
+                       rdfs:subPropertyOf emmo:EMMO_fd689787_31b0_41cf_bf03_0d69af76469d ;
+                       rdfs:domain chameo:RawData ;
+                       rdfs:range emmo:EMMO_bd325ef5_4127_420c_83d3_207b3e2184fd ;
+                       rdfs:comment "Rotation speed in the pump device Data measurement." ;
+                       rdfs:label "hasMillSpeedData" ;
+                       skos:prefLabel "hasMillSpeedData"@en .
+
+
+###  https://w3id.org/netzsch/public/ontology#hasMillTipSpeedData
+netzsch:hasMillTipSpeedData rdf:type owl:ObjectProperty ;
+                          rdfs:subPropertyOf emmo:EMMO_fd689787_31b0_41cf_bf03_0d69af76469d ;
+                          rdfs:domain chameo:RawData ;
+                          rdfs:range emmo:EMMO_81369540_1b0e_471b_9bae_6801af22800e ;
+                          rdfs:comment "Tip speed in the pump device Data measurement." ;
+                          rdfs:label "hasMillTipSpeedData" ;
+                          skos:prefLabel "hasMillTipSpeedData"@en .
+
+
+###  https://w3id.org/netzsch/public/ontology#hasMillTorqueData
+netzsch:hasMillTorqueData rdf:type owl:ObjectProperty ;
+                        rdfs:subPropertyOf emmo:EMMO_fd689787_31b0_41cf_bf03_0d69af76469d ;
+                        rdfs:domain chameo:RawData ;
+                        rdfs:range emmo:EMMO_aaf9dd7f_0474_40d0_9606_02def8515249 ;
+                        rdfs:comment "Torque in the pump device Data measurement." ;
+                        rdfs:label "hasMillTorqueData" ;
+                        skos:prefLabel "hasMillTorqueData"@en .
+
+
+###  https://w3id.org/netzsch/public/ontology#hasPumpViscosityData
+netzsch:hasPumpViscosityData rdf:type owl:ObjectProperty ;
+                           rdfs:subPropertyOf emmo:EMMO_fd689787_31b0_41cf_bf03_0d69af76469d ;
+                           rdfs:domain chameo:RawData ;
+                           rdfs:range emmo:EMMO_908da3d5_775e_425e_af96_33914618eb66 ;
+                           rdfs:comment "Viscosity in the pump device Data measurement from E&H flow meter." ;
+                           rdfs:label "hasPumpViscosityData" ;
+                           skos:prefLabel "hasPumpViscosityData"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  https://w3id.org/netzsch/public/ontology#MillDevice
+netzsch:MillDevice rdf:type owl:Class ;
+                 rdfs:subClassOf equipment:ManufacturingDevice ;
+                 rdfs:comment "Milling device for the production of electrode slurry, corresponding to the milling chamber."@en ;
+                 rdfs:label "MillingDevice"@en ;
+                 skos:prefLabel "MillingDevice"@en .
+
+
+###  https://w3id.org/netzsch/public/ontology#MillingDevice
+netzsch:MillingDevice rdf:type owl:Class .
+
+
+###  https://w3id.org/netzsch/public/ontology#SlurryMillingMixingProcess
+netzsch:SlurryMillingMixingProcess rdf:type owl:Class ;
+                                 rdfs:subClassOf emmo:EMMO_a4d66059_5dd3_4b90_b4cb_10960559441b ;
+                                 rdfs:comment "Milling and mixing of slurry for electrodes."@en ;
+                                 rdfs:label "SlurryMillingMixingProcess"@en ;
+                                 skos:prefLabel "SlurryMillingMixingProcess"@en .
+
+
+###  https://w3id.org/netzsch/public/ontology#SlurryMillingProcess
+netzsch:SlurryMillingProcess rdf:type owl:Class ;
+                           rdfs:subClassOf emmo:EMMO_71d1c8f0_c6e3_44b5_a4b6_1b74ff35698a ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty equipment:hasDevice ;
+                                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                             owl:onClass mixer:MillDevice
+                                           ] ;
+                           rdfs:comment "Process of slurry milling."@en ;
+                           rdfs:label "SlurryMillingProcess"@en ;
+                           skos:prefLabel "SlurryMillingProcess"@en .
+
+
