@@ -165,7 +165,7 @@ netzsch:SlurryMillingProcess rdf:type owl:Class ;
                                            [ rdf:type owl:Restriction ;
                                              owl:onProperty equipment:hasDevice ;
                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                                             owl:onClass mixer:MillDevice
+                                             owl:onClass netzsch:MillDevice
                                            ] ;
                            rdfs:comment "Process of slurry milling."@en ;
                            rdfs:label "SlurryMillingProcess"@en ;
