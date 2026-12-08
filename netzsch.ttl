@@ -1,4 +1,3 @@
-@prefix : <http://example.org/ontology/unknown#> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -14,9 +13,9 @@
 @prefix chameo: <https://w3id.org/emmo/domain/characterisation-methodology/chameo#> .
 @prefix battinfo: <http://w3id.org/battinfo#> .
 @prefix equipment: <https://w3id.org/batteryequipment/public/ontology#> .
-@base <http://example.org/ontology/unknown#> .
+@base <https://w3id.org/netzsch/public/ontology> .
 
-<https://w3id.org/netzsch/public/ontology#> rdf:type owl:Ontology ;
+<https://w3id.org/netzsch/public/ontology> rdf:type owl:Ontology ;
                                              owl:imports <https://w3id.org/emmo/1.0.0-rc1> ,
                                                          <https://w3id.org/emmo/1.0.0-beta7/disciplines/manufacturing> ,
                                                          <https://w3id.org/emmo/domain/characterisation-methodology/1.0.0/chameo-inferred> ;
