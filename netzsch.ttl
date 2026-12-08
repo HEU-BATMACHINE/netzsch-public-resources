@@ -4,6 +4,8 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix csvw: <http://www.w3.org/ns/csvw#> .
 @prefix emmo: <https://w3id.org/emmo#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -21,7 +23,23 @@
                                              rdfs:comment "An extension of the EMMO ontology defining the equipment and processes for the mixer equipment." ,
                                                           "An extension of the EMMO ontology defining the generic concepts for the description of battery production equipment." ;
                                              rdfs:label "Custom ontology for describing battery production equipment." ,
-                                                        "Custom ontology for describing mixer for batteries." .
+                                                        "Custom ontology for describing mixer for batteries." ;
+                                             dcterms:title "Custom ontology for describing NETZSCH mixer for batteries"@en ;
+                                             dcterms:description "An extension of the EMMO ontology defining the equipment and processes for the mixer equipment."@en ;
+                                             dcterms:bibliographicCitation "SINTEF (2024). Custom ontology for describing NETZSCH mixer for batteries (version 1.0.0). https://w3id.org/netzsch/public/ontology/1.0.0"@en ;
+                                             dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+                                             vann:preferredNamespacePrefix "mixer" ;
+                                             vann:preferredNamespaceUri <https://w3id.org/netzsch/public/ontology#> ;
+                                             dcterms:created "2024-05-06"^^xsd:date ;
+                                             dcterms:issued "2024-05-06"^^xsd:date ;
+                                             dcterms:modified "2026-12-08"^^xsd:date ;
+                                             dcterms:publisher "SINTEF" ;
+                                             dcterms:contributor "SINTEF"@en , "SINTEF Industry"@en ;
+                                             dcterms:creator "Sridevi Krishnamurthi (SINTEF)"@en ,
+                                                             "Simon Clark (SINTEF)"@en ,
+                                                             "Sylvain Gouttebroze (SINTEF)"@en ;
+                                             owl:versionIRI <https://w3id.org/netzsch/public/ontology/1.0.0> ;
+                                             owl:versionInfo "1.0.0"@en .
 
 #################################################################
 #    Object Properties
@@ -477,7 +495,11 @@ equipment:MeasurementPoint rdf:type owl:Class ;
 
 
 ###  https://w3id.org/emmo/domain/characterisation-methodology/chameo#RawData
-chameo:RawData rdf:type owl:Class .
+chameo:RawData rdf:type owl:Class ;
+               rdfs:isDefinedBy <https://w3id.org/emmo/domain/characterisation-methodology/chameo> ;
+               rdfs:comment "Data obtained directly from a characterisation or measurement device, before any processing (term reused from CHAMEO)."@en ;
+               rdfs:label "RawData"@en ;
+               skos:prefLabel "RawData"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#MillDevice
@@ -489,7 +511,10 @@ mixer:MillDevice rdf:type owl:Class ;
 
 
 ###  https://w3id.org/netzsch/public/ontology#MillingDevice
-mixer:MillingDevice rdf:type owl:Class .
+mixer:MillingDevice rdf:type owl:Class ;
+                    rdfs:comment "Milling device of the mixer equipment for the production of electrode slurry."@en ;
+                    rdfs:label "MillingDevice"@en ;
+                    skos:prefLabel "MillingDevice"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#MixerDevice
@@ -532,7 +557,10 @@ mixer:MixerPumpDevice rdf:type owl:Class ;
 
 
 ###  https://w3id.org/netzsch/public/ontology#PumpDevice
-mixer:PumpDevice rdf:type owl:Class .
+mixer:PumpDevice rdf:type owl:Class ;
+                 rdfs:comment "Pump device for the pumping of electrode slurry."@en ;
+                 rdfs:label "PumpDevice"@en ;
+                 skos:prefLabel "PumpDevice"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#SlurryMillingMixingProcess
