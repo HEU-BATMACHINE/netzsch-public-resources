@@ -416,7 +416,8 @@ equipment:CommandInput rdf:type owl:Class ;
                        rdfs:subClassOf emmo:EMMO_2a888cdf_ec4a_4ec5_af1c_0343372fc978 ;
                        rdfs:comment "Class to define the control command for an equipment."@en ;
                        rdfs:label "CommandInput"@en ;
-                       skos:prefLabel "CommandInput"@en .
+                       skos:prefLabel "CommandInput"@en ;
+                       emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Control command for an equipment"@en .
 
 
 ###  https://w3id.org/batteryequipment/public/ontology#CommandPoint
@@ -433,7 +434,8 @@ equipment:CommandPoint rdf:type owl:Class ;
                                        ] ;
                        rdfs:comment "Class to define the command points collected from the equipment."@en ;
                        rdfs:label "CommandPoint"@en ;
-                       skos:prefLabel "CommandPoint"@en .
+                       skos:prefLabel "CommandPoint"@en ;
+                       emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Command point collected from an equipment"@en .
 
 
 ###  https://w3id.org/batteryequipment/public/ontology#CommandProperty
@@ -441,7 +443,8 @@ equipment:CommandProperty rdf:type owl:Class ;
                           rdfs:subClassOf emmo:EMMO_dd4a7f3e_ef56_466c_ac1a_d2716b5f87ec ;
                           rdfs:comment "A command to be sent to a device."@en ;
                           rdfs:label "CommandProperty"@en ;
-                          skos:prefLabel "CommandProperty"@en .
+                          skos:prefLabel "CommandProperty"@en ;
+                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Command sent to a device"@en .
 
 
 ###  https://w3id.org/batteryequipment/public/ontology#DeviceControlProcess
@@ -449,7 +452,8 @@ equipment:DeviceControlProcess rdf:type owl:Class ;
                                rdfs:subClassOf emmo:EMMO_51645022_3a21_4fa9_a9ce_a795eebbeca7 ;
                                rdfs:comment "Class to define the control process for an equipment."@en ;
                                rdfs:label "DeviceControlProcess"@en ;
-                               skos:prefLabel "DeviceControlProcess"@en .
+                               skos:prefLabel "DeviceControlProcess"@en ;
+                               emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Control process for an equipment"@en .
 
 
 ###  https://w3id.org/batteryequipment/public/ontology#ManufacturingComponent
@@ -457,7 +461,8 @@ equipment:ManufacturingComponent rdf:type owl:Class ;
                                  rdfs:subClassOf emmo:EMMO_5c68497d_2544_4cd4_897b_1ea783c9f6fe ;
                                  rdfs:comment "A component is a smaller part or unit within a larger system or piece of equipment. It typically has a specific role or function within the equipment but doesn't perform the overall task on its own. Examples include a processor in a computer, a gear in an engine, or a valve in a pump. Components are building blocks of equipment and must be integrated into a system to contribute to the equipment's overall function."@en ;
                                  rdfs:label "ManufacturingComponent"@en ;
-                                 skos:prefLabel "ManufacturingComponent"@en .
+                                 skos:prefLabel "ManufacturingComponent"@en ;
+                                 emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Part of a manufacturing equipment"@en .
 
 
 ###  https://w3id.org/batteryequipment/public/ontology#ManufacturingDevice
@@ -465,7 +470,8 @@ equipment:ManufacturingDevice rdf:type owl:Class ;
                               rdfs:subClassOf emmo:EMMO_5c68497d_2544_4cd4_897b_1ea783c9f6fe ;
                               rdfs:comment "Refers to a smaller, often more self-contained tool or machine that serves a specific function. Devices are typically simpler than equipment and are often more portable or singular in function. Example: A thermometer, smartphone, or a blood pressure monitor would be considered a device because they are relatively small and perform specific functions."@en ;
                               rdfs:label "ManufacturingDevice"@en ;
-                              skos:prefLabel "ManufacturingDevice"@en .
+                              skos:prefLabel "ManufacturingDevice"@en ;
+                              emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Device with a specific manufacturing function"@en .
 
 
 ###  https://w3id.org/batteryequipment/public/ontology#ManufacturingEquipment
@@ -473,7 +479,8 @@ equipment:ManufacturingEquipment rdf:type owl:Class ;
                                  rdfs:subClassOf emmo:EMMO_5c68497d_2544_4cd4_897b_1ea783c9f6fe ;
                                  rdfs:comment "Refers to larger systems or sets of tools used for a specific purpose, often involving multiple components working together. Equipment generally denotes something more complex or industrial, such as manufacturing machinery, medical systems, or laboratory apparatus. Example: A printing press or a medical imaging machine would be considered equipment, as they are larger, more complex setups used for industrial or professional applications."@en ;
                                  rdfs:label "ManufacturingEquipment"@en ;
-                                 skos:prefLabel "ManufacturingEquipment"@en .
+                                 skos:prefLabel "ManufacturingEquipment"@en ;
+                                 emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "System of devices and components used for manufacturing"@en .
 
 
 ###  https://w3id.org/batteryequipment/public/ontology#MeasurementPoint
@@ -490,15 +497,15 @@ equipment:MeasurementPoint rdf:type owl:Class ;
                                            ] ;
                            rdfs:comment "Class to define the measurement points collected from the equipment."@en ;
                            rdfs:label "MeasurementPoint"@en ;
-                           skos:prefLabel "MeasurementPoint"@en .
+                           skos:prefLabel "MeasurementPoint"@en ;
+                           emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Measurement point collected from an equipment"@en .
 
 
 ###  https://w3id.org/emmo/domain/characterisation-methodology/chameo#RawData
 chameo:RawData rdf:type owl:Class ;
                rdfs:isDefinedBy <https://w3id.org/emmo/domain/characterisation-methodology/chameo> ;
                rdfs:comment "Data obtained directly from a characterisation or measurement device, before any processing (term reused from CHAMEO)."@en ;
-               rdfs:label "RawData"@en ;
-               skos:prefLabel "RawData"@en .
+               rdfs:label "RawData"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#MillDevice
@@ -506,14 +513,16 @@ mixer:MillDevice rdf:type owl:Class ;
                  rdfs:subClassOf equipment:ManufacturingDevice ;
                  rdfs:comment "Milling device for the production of electrode slurry, corresponding to the milling chamber."@en ;
                  rdfs:label "MillingDevice"@en ;
-                 skos:prefLabel "MillingDevice"@en .
+                 skos:prefLabel "MillingDevice"@en ;
+                 emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Milling chamber of the mixer"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#MillingDevice
 mixer:MillingDevice rdf:type owl:Class ;
                     rdfs:comment "Milling device of the mixer equipment for the production of electrode slurry."@en ;
                     rdfs:label "MillingDevice"@en ;
-                    skos:prefLabel "MillingDevice"@en .
+                    skos:prefLabel "MillingDevice"@en ;
+                    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Milling device of the mixer equipment"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#MixerDevice
@@ -521,7 +530,8 @@ mixer:MixerDevice rdf:type owl:Class ;
                   rdfs:subClassOf equipment:ManufacturingDevice ;
                   rdfs:comment "Mixer device for the production of electrode slurry, corresponding to the main mixing chamber."@en ;
                   rdfs:label "MixerDevice"@en ;
-                  skos:prefLabel "MixerDevice"@en .
+                  skos:prefLabel "MixerDevice"@en ;
+                  emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Main mixing chamber of the mixer"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#MixerEquipment
@@ -544,7 +554,8 @@ mixer:MixerEquipment rdf:type owl:Class ;
                                      ] ;
                      rdfs:comment "Mixer equipment for the production of electrode slurry."@en ;
                      rdfs:label "MixerEquipment"@en ;
-                     skos:prefLabel "MixerEquipment"@en .
+                     skos:prefLabel "MixerEquipment"@en ;
+                     emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Mixer equipment for electrode slurry production"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#MixerPumpDevice
@@ -552,14 +563,16 @@ mixer:MixerPumpDevice rdf:type owl:Class ;
                       rdfs:subClassOf equipment:ManufacturingDevice ;
                       rdfs:comment "Mixer Pump device for the production of electrode slurry, corresponding to the pump circulating the slurry."@en ;
                       rdfs:label "MixerPumpDevice"@en ;
-                      skos:prefLabel "MixerPumpDevice"@en .
+                      skos:prefLabel "MixerPumpDevice"@en ;
+                      emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Pump circulating the slurry in the mixer"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#PumpDevice
 mixer:PumpDevice rdf:type owl:Class ;
                  rdfs:comment "Pump device for the pumping of electrode slurry."@en ;
                  rdfs:label "PumpDevice"@en ;
-                 skos:prefLabel "PumpDevice"@en .
+                 skos:prefLabel "PumpDevice"@en ;
+                 emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Pump for electrode slurry"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#SlurryMillingMixingProcess
@@ -567,7 +580,8 @@ mixer:SlurryMillingMixingProcess rdf:type owl:Class ;
                                  rdfs:subClassOf emmo:EMMO_a4d66059_5dd3_4b90_b4cb_10960559441b ;
                                  rdfs:comment "Milling and mixing of slurry for electrodes."@en ;
                                  rdfs:label "SlurryMillingMixingProcess"@en ;
-                                 skos:prefLabel "SlurryMillingMixingProcess"@en .
+                                 skos:prefLabel "SlurryMillingMixingProcess"@en ;
+                                 emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Milling and mixing of electrode slurry"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#SlurryMillingProcess
@@ -580,7 +594,8 @@ mixer:SlurryMillingProcess rdf:type owl:Class ;
                                            ] ;
                            rdfs:comment "Process of slurry milling."@en ;
                            rdfs:label "SlurryMillingProcess"@en ;
-                           skos:prefLabel "SlurryMillingProcess"@en .
+                           skos:prefLabel "SlurryMillingProcess"@en ;
+                           emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Milling of electrode slurry"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#SlurryMixingProcess
@@ -593,7 +608,8 @@ mixer:SlurryMixingProcess rdf:type owl:Class ;
                                           ] ;
                           rdfs:comment "Mixing of slurry for electrodes."@en ;
                           rdfs:label "SlurryMixingProcess"@en ;
-                          skos:prefLabel "SlurryMixingProcess"@en .
+                          skos:prefLabel "SlurryMixingProcess"@en ;
+                          emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Mixing of electrode slurry"@en .
 
 
 ###  https://w3id.org/netzsch/public/ontology#SlurryPumpingProcess
@@ -606,7 +622,8 @@ mixer:SlurryPumpingProcess rdf:type owl:Class ;
                                            ] ;
                            rdfs:comment "Process of slurry pumping."@en ;
                            rdfs:label "SlurryPumpingProcess"@en ;
-                           skos:prefLabel "SlurryPumpingProcess"@en .
+                           skos:prefLabel "SlurryPumpingProcess"@en ;
+                           emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "Pumping of electrode slurry"@en .
 
 
 ###  Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi
